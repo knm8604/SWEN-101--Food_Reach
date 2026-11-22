@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="activity.css">
+    <link rel="icon" type="image/x-icon" href="../images/green_logo.png">
+    <title>Food Reach</title>
+    <script src="app.js" defer></script>
+    <!-- Chart.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js"></script>
+    <script src="chart.js" defer></script>
+
+</head>
+<body>
+    <!-- NAVBAR (COPY FOR ALL PAGES), LINK "navbar.css" FOR STYLES, CHANGE ANY RELATIVE PATHS AS NEEDED -->
+    <div class="nav-container">
+        <!--Logo-->
+        <div class="nav-logo">
+            <a href="home_page.html"><img src="images/logo.png" alt="FoodReach logo" ></a>
+        </div>
+        <!--Menu icon-->
+        <i class="ri-menu-line menu"></i>
+
+        <div class="nav-links-container">
+            <!--Closing meny icon-->
+            <i class="ri-close-line close-menu"></i>
+
+            <!--List of item in nav bar-->
+            <ul class="nav-links">
+                <!-- Search icon -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-search-line"></i>
+                </a></li>
+
+                <!-- Donate dropdown -->
+                <li class="nav-links-items dropdown-menu-branch"><a href="#" data-toggle="dropdown-menu">Donate<i class="ri-arrow-down-s-line arrow_down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-map-pin-line icon"></i>Search by Location</a></li>
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-hand-heart-line icon"></i>Search by Charity</a></li>
+                        <li class="dropdown-menu-item"><a href="request.html"><i class="ri-message-3-line icon"></i>Search by Request</a></li>
+                    </ul>
+                </li>
+
+                <!-- Request dropdown -->
+                <li class="nav-links-items dropdown-menu-branch"><a href="#" data-toggle="dropdown-menu">Request<i class="ri-arrow-down-s-line arrow_down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-hand-coin-line icon"></i>Request Monetary Donation</a></li>
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-restaurant-line icon"></i>Request Food Donation</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="nav-links">
+                <!-- About -->
+                <li class="nav-links-items"><a href="../about.html">About us</a></li>
+
+                <!-- Notification -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-notification-4-line icon"></i>
+                </a></li>
+
+                <!-- Avatar icon -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-account-circle-line icon"></i>
+                </a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- END OF NAVBAR -->
+    <!-- ACTIVITY PAGE -->
+    <div class="activity-title">
+        <i class="ri-pulse-line"></i><h1>Activity</h1>
+    </div>
+    
+    <div class="dashboard">
+        <!-- Money donation table -->
+         <section class="stats-card money-card">
+            <h2>TOTAL MONEY DONATED</h2>
+
+            <div class="content">
+                <h3>$1,250.00</h3>
+
+                <!-- Total money chart -->
+                <canvas id="moneyChart"></canvas>
+                <div class="statistics">
+                    <div>
+                        <p>Number of Donations:</p>
+                        <h4>15</h4>
+                    </div>
+                    <div>
+                        <p>Average Donation:</p>
+                        <h4>$83.33</h4>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#">VIEW MONETARY DONATION</a> 
+         </section>
+
+         <!-- IMPACT OVERVIEW -->
+         <section class="impact-card">
+
+            <h2>IMPACT OVERVIEW</h2>
+            <img src="images/overview.png" alt="Overview image">
+            <p>Your contributions have helped 75 families 
+                and supported 3 local food banks. 
+                Keep making a difference!
+            </p>
+
+            <div class="impact-links">
+               <p>Download this</p>
+               <a href="#">DOWNLOAD SUMMARY REPORT</a>
+               
+               <P>Share your stats with</P>
+               <a href="#">SHARE CONTRIBUTION STATS</a>
+            </div>
+         </section>
+
+        <!-- FOOD DONATION TABLE-->
+        <section class="stats-card food-card">
+            <h2>TOTAL FOOD DONATION</h2>
+            <div class="content">
+                <h3>520 lbs</h3>
+
+                <canvas id="foodChart"></canvas>
+                <div class="statistics">
+                    <div>
+                        <p>Total Items:</p>
+                        <h4>350</h4>
+                    </div>
+                    <div>
+                        <p>Most Common Item:</p>
+                        <h4>Canned Goods</h4>
+                    </div>
+                </div>
+                <a href="#">VIEW FOOD DONATION</a>
+
+            </div>
+        </section>
+
+    </div>
+</body>
+
+
+
