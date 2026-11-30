@@ -4,8 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FoodReach - Search Charities</title>
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="icon" type="image/x-icon" href="../images/green_logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet">
+    <script src="app.js" defer></script>
     <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap">
     
     <style>
         /* General Reset */
@@ -13,7 +17,7 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Poppins', sans-serif;
         }
 
         body {
@@ -23,50 +27,7 @@
             display: flex;
             flex-direction: column;
         }
-
-        /* --- Navigation Bar --- */
-        .navbar {
-            background-color: #2e4a24; /* Dark green matching screenshot */
-            color: white;
-            height: 60px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 20px;
-            position: relative;
-        }
-
-        .nav-left, .nav-right {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-            font-size: 14px;
-        }
-
-        .nav-item {
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            gap: 5px;
-        }
-
-        /* Center Logo Styling - UPDATED FOR IMAGE */
-        .logo-container {
-            position: absolute;
-            left: 50%;
-            transform: translateX(-50%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        /* Controls the size of the imported logo image */
-        .logo-img {
-            height: 40px; /* Adjust this value to make the logo bigger or smaller */
-            width: auto;  /* Keeps the aspect ratio correct */
-            object-fit: contain;
-        }
-
+    
         /* --- Main Content Area --- */
         .main-content {
             padding: 30px;
@@ -160,28 +121,60 @@
     </style>
 </head>
 <body>
-
-    <!-- Top Navigation Bar -->
-    <nav class="navbar">
-        <!-- Left Side Icons/Menus -->
-        <div class="nav-left">
-            <div class="nav-item"><i class="fas fa-search" style="font-size: 18px;"></i></div>
-            <div class="nav-item">Donate <i class="fas fa-caret-down" style="font-size: 10px;"></i></div>
-            <div class="nav-item">Request <i class="fas fa-caret-down" style="font-size: 10px;"></i></div>
+     <!-- NAVBAR (COPY FOR ALL PAGES), LINK "navbar.css" FOR STYLES, CHANGE ANY RELATIVE PATHS AS NEEDED -->
+    <div class="nav-container">
+        <!--Logo-->
+        <div class="nav-logo">
+            <a href="home_page.html"><img src="../images/logo.png" alt="FoodReach logo"></a>
         </div>
+        <!--Menu icon-->
+        <i class="ri-menu-line menu"></i>
 
-        <!-- Center Logo (Using Image File) -->
-        <div class="logo-container">
-            <img src="images/foodreach-logo.png" alt="FoodReach Logo" class="logo-img">
-        </div>
+        <div class="nav-links-container">
+            <!--Closing meny icon-->
+            <i class="ri-close-line close-menu"></i>
 
-        <!-- Right Side Icons/Menus -->
-        <div class="nav-right">
-            <div class="nav-item">About <i class="fas fa-caret-down" style="font-size: 10px;"></i></div>
-            <div class="nav-item"><i class="fas fa-bell" style="font-size: 18px;"></i></div>
-            <div class="nav-item"><i class="fas fa-user-circle" style="font-size: 20px;"></i></div>
+            <!--List of item in nav bar-->
+            <ul class="nav-links">
+                <!-- Search icon -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-search-line"></i>
+                </a></li>
+
+                <!-- Donate dropdown -->
+                <li class="nav-links-items dropdown-menu-branch"><a href="#" data-toggle="dropdown-menu">Donate<i class="ri-arrow-down-s-line arrow_down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-map-pin-line icon"></i>Search by Location</a></li>
+                        <li class="dropdown-menu-item"><a href="search_by_charity.html"><i class="ri-hand-heart-line icon"></i>Search by Charity</a></li>
+                        <li class="dropdown-menu-item"><a href="request.html"><i class="ri-message-3-line icon"></i>Search by Request</a></li>
+                    </ul>
+                </li>
+
+                <!-- Request dropdown -->
+                <li class="nav-links-items dropdown-menu-branch"><a href="#" data-toggle="dropdown-menu">Request<i class="ri-arrow-down-s-line arrow_down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-hand-coin-line icon"></i>Request Monetary Donation</a></li>
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-restaurant-line icon"></i>Request Food Donation</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="nav-links">
+                <!-- About -->
+                <li class="nav-links-items"><a href="../about.html">About us</a></li>
+
+                <!-- Notification -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-notification-4-line icon"></i>
+                </a></li>
+
+                <!-- Avatar icon -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-account-circle-line icon"></i>
+                </a></li>
+            </ul>
         </div>
-    </nav>
+    </div>
+    <!-- END OF NAVBAR -->
 
     <!-- Main Content -->
     <div class="main-content">
