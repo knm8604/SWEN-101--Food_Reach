@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins');
+
+/* ===================GENERAL==================== */
+:root {
+    --primary-green: #3A5B22;
+    --light-blue: #5F8DDC;
+    --money-box: #DDE8F9;
+    --money-box-stroke: #5A8BDE;
+    --money-font: #2B4C75;
+    --food-box: #DEEFD5;
+    --food-stroke: #99CF74;
+    --food-font: #164101;
+    --gray: #5A5A5A;
+}
+
+* {
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+div.settings-label {
+    margin: 3% 4% 0;
+    width: 32%;
+    display: flex;
+}
+
+img.gear-icon {
+    width: 66px;
+    height: 66px;
+    margin-top: 12px;
+}
+
+.settings-label h1 {
+    font-size: 60px;
+    padding-left: 12px;
+    color: var(--primary-green);
+}
+
+div.segment {
+    margin-left: 9vw;
+}
+
+div.segment h2 {
+    color: var(--gray);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+div.parts {
+    width: 90%;
+    display: flex;
+}
+
+img.profile-picture {
+    width: 180px;
+    margin: 15px 4vw;
+}
+
+div.buttons {
+    margin: 5px 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+button {
+    border-radius: 30px;
+    border: 3px solid var(--primary-green);
+    padding: 7px 17px;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    width: 10rem;
+}
+
+button.button-filled {
+    background-color: var(--primary-green);
+    color: white;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    transition: 0.2s ease;
+}
+
+hr {
+    height: 3px;
+    background-color: var(--gray);
+    margin-left: 8vw;
+    margin-right: 12vw;
+    margin-bottom: 1vw;
+    margin-top: 1vw;
+}
+
+p {
+    margin: 5px 4vw;
+    font-size: 20px;
+    width: 180px;
+}
+
+div.emails {
+    display: block;
+    width: 300px;
+}
+
+div.email {
+    display: flex;
+    width: 180px;
+}
+
+.email p {
+    margin: 7px 0px;
+}
+
+.email img {
+    margin: 5px 1vw 5px 4vw;
+    width: 40px;
+}
+
+.buttons img {
+    width: 40px;
+}
