@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="icon" type="image/x-icon" href="../images/green_logo.png">
+    <link rel="stylesheet" href="css/settings.css">
+    <title>Food Reach</title>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <!-- NAVBAR (COPY FOR ALL PAGES), LINK "navbar.css" FOR STYLES, CHANGE ANY RELATIVE PATHS AS NEEDED -->
+    <div class="nav-container">
+        <!--Logo-->
+        <div class="nav-logo">
+            <a href="home_page.html"><img src="../images/logo.png" alt="FoodReach logo"></a>
+        </div>
+        <!--Menu icon-->
+        <i class="ri-menu-line menu"></i>
+
+        <div class="nav-links-container">
+            <!--Closing meny icon-->
+            <i class="ri-close-line close-menu"></i>
+
+            <!--List of item in nav bar-->
+            <ul class="nav-links">
+                <!-- Search icon -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-search-line"></i>
+                </a></li>
+
+                <!-- Donate dropdown -->
+                <li class="nav-links-items dropdown-menu-branch"><a href="#" data-toggle="dropdown-menu">Donate<i class="ri-arrow-down-s-line arrow_down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-map-pin-line icon"></i>Search by Location</a></li>
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-hand-heart-line icon"></i>Search by Charity</a></li>
+                        <li class="dropdown-menu-item"><a href="request.html"><i class="ri-message-3-line icon"></i>Search by Request</a></li>
+                    </ul>
+                </li>
+
+                <!-- Request dropdown -->
+                <li class="nav-links-items dropdown-menu-branch"><a href="#" data-toggle="dropdown-menu">Request<i class="ri-arrow-down-s-line arrow_down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-hand-coin-line icon"></i>Request Monetary Donation</a></li>
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-restaurant-line icon"></i>Request Food Donation</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="nav-links">
+                <!-- About -->
+                <li class="nav-links-items"><a href="../about.html">About us</a></li>
+
+                <!-- Notification -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-notification-4-line icon"></i>
+                </a></li>
+
+                <!-- Avatar icon -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-account-circle-line icon"></i>
+                </a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- END OF NAVBAR -->
+    <div class="settings-label">
+        <img class="gear-icon" src="images/gear_icon.png" alt="Settings Icon">
+        <h1>Settings</h1>
+    </div>
+    <!-- PROFILE PICTURE -->
+    <div class="segment">
+        <h2>Profile Picture</h2>
+        <div class="parts">
+            <img class="profile-picture" src="images/profile_picture.png" alt="Profile Picture">
+            <div class="buttons">
+                <button class="button-filled">Change Photo</button>
+                <button class="button-empty">Remove Photo</button>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <!-- NAME -->
+    <div class="segment">
+        <h2>Name</h2>
+        <div class="parts">
+            <p>Max Johnson</p>
+            <div class="buttons">
+                <button class="button-empty">Edit</button>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <!-- EMAIL ADDRESS -->
+    <div class="segment">
+        <h2>Email Address</h2>
+        <div class="parts">
+            <p>max.johnson123@gmail.com</p>
+            <div class="buttons">
+                <button class="button-empty">Edit</button>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <!-- SWITCH ACCOUNT -->
+    <div class="segment">
+        <h2>Switch Account</h2>
+        <div class="parts">
+            <div class="emails">
+                <div class="email">
+                    <img src="images/profile_picture.png">
+                    <p>max.johnson123@gmail.com</p>
+                </div>
+                <div class="email">
+                    <img src="images/profile_picture.png">
+                    <p>max123@icloud.com</p>
+                </div>
+            </div>
+            <div class="buttons">
+                <img src="images/checkmark.png">
+                <button class="button-empty">Switch Account</button>
+            </div>
+        </div>
+    </div>
+    <br>
+</body>
+</html>
+    

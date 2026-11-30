@@ -23,6 +23,7 @@ body {
     width: 100%;
     object-fit: cover;
     margin-left: 15rem;
+    cursor: pointer;
 }
 .nav-logo {
     width: 120px;
@@ -30,6 +31,13 @@ body {
 
     position: absolute;
     left: 28%;
+    z-index: 4000;
+}
+.nav-logo a {
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    width: 100%;
 }
 .nav-links-container {
     /* padding: 16px 0; */
