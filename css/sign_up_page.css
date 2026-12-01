@@ -1,0 +1,215 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #dcdcdc; /* Gray background */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main Container */
+.auth-container {
+    display: flex;
+    width: 100%;
+    max-width: 1100px;
+    height: 850px; 
+    background-color: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Left Side: Form --- */
+.form-panel {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 80px; 
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.form-content {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Logo Styling */
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px; 
+}
+
+.logo-img {
+    max-width: 220px; 
+    height: auto;
+    object-fit: contain;
+}
+
+/* Typography */
+h1 {
+    text-align: center;
+    font-size: 28px;
+    color: #1a1a1a;
+    margin-bottom: 30px;
+}
+
+/* Form Groups */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+    color: #333;
+}
+
+.input-group input::placeholder {
+    color: #aaa;
+}
+
+.input-group input:focus {
+    border-color: #2e4a24;
+}
+
+/* Checkbox */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #2e4a24;
+    cursor: pointer;
+}
+
+.checkbox-group label {
+    color: #333;
+    font-weight: 500;
+}
+
+.checkbox-group a {
+    color: #1a1a1a;
+    text-decoration: underline;
+}
+
+/* Primary Button */
+.btn-primary {
+    width: 100%;
+    background-color: #2e4a24;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #3e6331;
+}
+
+/* Divider */
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 25px 0;
+    color: #333;
+    font-size: 12px;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #ddd;
+}
+
+.divider::before { margin-right: 15px; }
+.divider::after { margin-left: 15px; }
+
+/* Bottom Links */
+.bottom-links {
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.bottom-links p {
+    margin-bottom: 6px;
+}
+
+.bottom-links a {
+    color: #4a90e2;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.bottom-links a:hover {
+    text-decoration: underline;
+}
+
+/* --- Right Side: Image --- */
+.image-panel {
+    flex: 1;
+    background-color: #f5f5f5;
+}
+
+.image-panel img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0 25px 25px 0;
+}
+
+/* Responsive Design for smaller screens */
+@media (max-width: 900px) {
+    .auth-container {
+        flex-direction: column;
+        height: auto;
+        max-width: 500px;
+    }
+    
+    .image-panel {
+        display: none;
+    }
+    
+    .form-panel {
+        padding: 40px;
+    }
+}
