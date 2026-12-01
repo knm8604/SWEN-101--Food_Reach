@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodReach - Search Charities</title>
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="icon" type="image/x-icon" href="../images/green_logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet">
+    <script src="app.js" defer></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap">
+    
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #333;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+    
+        /* --- Main Content Area --- */
+        .main-content {
+            padding: 30px;
+            flex-grow: 1;
+            overflow-y: auto; /* Allows scrolling like in screenshot */
+            /* Custom Scrollbar Styling */
+            scrollbar-width: thin;
+        }
+
+        /* Custom Scrollbar for Chrome/Safari */
+        .main-content::-webkit-scrollbar {
+            width: 8px;
+        }
+        .main-content::-webkit-scrollbar-thumb {
+            background-color: #888; 
+            border-radius: 4px;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #000;
+        }
+
+        /* Search Bar */
+        .search-container {
+            position: relative;
+            margin-bottom: 25px;
+            max-width: 100%;
+        }
+
+        .search-container i {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #666;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 12px 12px 12px 45px; /* Left padding for icon */
+            border: 1px solid #ccc;
+            border-radius: 25px; /* Rounded corners */
+            font-size: 16px;
+            outline: none;
+            color: #555;
+        }
+
+        .search-input::placeholder {
+            color: #888;
+        }
+
+        /* --- Card List --- */
+        .card-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px; /* Space between cards */
+        }
+
+        .card {
+            background-color: #f0f0f0; /* Light gray */
+            border: 1px solid #ccc;
+            border-radius: 15px;
+            height: 140px; /* Approximate height */
+            position: relative;
+            display: flex;
+            align-items: flex-end; /* Align button to bottom */
+            justify-content: flex-end; /* Align button to right */
+            padding: 20px;
+        }
+
+        /* Green Donate Button */
+        .donate-btn {
+            background-color: #2e4a24;
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .donate-btn:hover {
+            background-color: #3e6331;
+        }
+
+    </style>
+</head>
+<body>
+     <!-- NAVBAR (COPY FOR ALL PAGES), LINK "navbar.css" FOR STYLES, CHANGE ANY RELATIVE PATHS AS NEEDED -->
+    <div class="nav-container">
+        <!--Logo-->
+        <div class="nav-logo">
+            <a href="home_page.html"><img src="../images/logo.png" alt="FoodReach logo"></a>
+        </div>
+        <!--Menu icon-->
+        <i class="ri-menu-line menu"></i>
+
+        <div class="nav-links-container">
+            <!--Closing meny icon-->
+            <i class="ri-close-line close-menu"></i>
+
+            <!--List of item in nav bar-->
+            <ul class="nav-links">
+                <!-- Search icon -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-search-line"></i>
+                </a></li>
+
+                <!-- Donate dropdown -->
+                <li class="nav-links-items dropdown-menu-branch"><a href="#" data-toggle="dropdown-menu">Donate<i class="ri-arrow-down-s-line arrow_down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-map-pin-line icon"></i>Search by Location</a></li>
+                        <li class="dropdown-menu-item"><a href="search_by_charity.html"><i class="ri-hand-heart-line icon"></i>Search by Charity</a></li>
+                        <li class="dropdown-menu-item"><a href="request.html"><i class="ri-message-3-line icon"></i>Search by Request</a></li>
+                    </ul>
+                </li>
+
+                <!-- Request dropdown -->
+                <li class="nav-links-items dropdown-menu-branch"><a href="#" data-toggle="dropdown-menu">Request<i class="ri-arrow-down-s-line arrow_down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-hand-coin-line icon"></i>Request Monetary Donation</a></li>
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-restaurant-line icon"></i>Request Food Donation</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="nav-links">
+                <!-- About -->
+                <li class="nav-links-items"><a href="../about.html">About us</a></li>
+
+                <!-- Notification -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-notification-4-line icon"></i>
+                </a></li>
+
+                <!-- Avatar icon -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-account-circle-line icon"></i>
+                </a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- END OF NAVBAR -->
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <h1>Search Charities</h1>
+
+        <!-- Search Bar -->
+        <div class="search-container">
+            <i class="fas fa-search"></i>
+            <input type="text" class="search-input" placeholder="Search for a Local Charity">
+        </div>
+
+        <!-- List of Cards -->
+        <div class="card-list">
+            <!-- Card 1 -->
+            <div class="card">
+                <button class="donate-btn">Donate</button>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <button class="donate-btn">Donate</button>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <button class="donate-btn">Donate</button>
+            </div>
+            
+            <!-- Card 4 (Partial view at bottom) -->
+            <div class="card">
+                <!-- Content would go here -->
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

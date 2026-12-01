@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodReach - Profile</title>
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="icon" type="image/x-icon" href="../images/green_logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet">
+    <script src="app.js" defer></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #dcdcdc; /* Gray background matching the screenshot */
+            color: #333;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+
+        /* --- Main Content Area --- */
+        .main-content {
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+        }
+
+        /* Main Profile Card Container */
+        .profile-card {
+            display: flex;
+            width: 100%;
+            max-width: 1200px;
+            height: 550px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden; /* Keeps child elements inside rounded corners */
+        }
+
+        /* Left Side (Green Gradient) */
+        .left-panel {
+            flex: 1;
+            background: linear-gradient(135deg, #0fa580 0%, #66bf6d 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            position: relative;
+            /* Creates the rounded corner effect on the inner edge */
+            border-top-right-radius: 20px; 
+            border-bottom-right-radius: 20px;
+        }
+
+        /* The White Rounded Square containing the user icon */
+        .avatar-container {
+            background-color: white;
+            width: 220px;
+            height: 220px;
+            border-radius: 45px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end; /* Aligns the person icon to the bottom */
+            overflow: hidden;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        /* The custom purple user icon */
+        .avatar-icon {
+            width: 140px;
+            height: 140px;
+            position: relative;
+            top: 15px;
+        }
+
+        .avatar-icon-head {
+            width: 60px;
+            height: 60px;
+            border: 12px solid #59359c;
+            border-radius: 50%;
+            margin: 0 auto;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .avatar-icon-body {
+            width: 140px;
+            height: 70px;
+            border: 12px solid #59359c;
+            border-bottom: none;
+            border-radius: 70px 70px 0 0;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+        }
+
+        /* Privacy Toggle Section */
+        .privacy-section {
+            text-align: center;
+            color: white;
+        }
+
+        .privacy-text {
+            font-size: 12px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .learn-more {
+            color: #e2c22a; /* Yellow link color */
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Toggle Switch Styling */
+        .toggle-switch {
+            position: relative;
+            display: inline-block;
+            width: 60px;
+            height: 30px;
+        }
+
+        .toggle-switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #1a1a1a;
+            transition: .4s;
+            border-radius: 34px;
+            display: flex;
+            align-items: center;
+            padding: 0 5px;
+        }
+
+        /* The white knob with the eye icon */
+        .slider::before {
+            position: absolute;
+            content: "\f070"; /* FontAwesome eye-slash */
+            font-family: "Font Awesome 7 Free";
+            font-weight: 900;
+            font-size: 12px;
+            color: #1a1a1a;
+            height: 24px;
+            width: 24px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Toggle Active State (Optional: if you want it clickable later) */
+        input:checked + .slider::before {
+            transform: translateX(30px);
+            content: "\f06e"; /* FontAwesome eye */
+        }
+
+        /* Right Side (Cream) */
+        .right-panel {
+            flex: 1;
+            background-color: #fdfbe4; /* Light cream/yellow background */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .greeting {
+            color: #2e4a24; /* Dark green */
+            font-size: 64px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .helped-text {
+            font-size: 42px;
+            font-weight: 700;
+            color: #000;
+            line-height: 1.2;
+        }
+
+        .people-count {
+            font-size: 72px;
+            font-weight: 900;
+            color: #f08c21; /* Orange color */
+            margin: 10px 0;
+            line-height: 1;
+        }
+
+        .people-text {
+            font-size: 42px;
+            font-weight: 700;
+            color: #000;
+            margin-bottom: 40px;
+        }
+
+        .details-btn {
+            background-color: #2e4a24; /* Dark green */
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .details-btn:hover {
+            background-color: #3e6331;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR (COPY FOR ALL PAGES), LINK "navbar.css" FOR STYLES, CHANGE ANY RELATIVE PATHS AS NEEDED -->
+    <div class="nav-container">
+        <!--Logo-->
+        <div class="nav-logo">
+            <a href="home_page.html"><img src="images/logo.png" alt="FoodReach logo" ></a>
+        </div>
+        <!--Menu icon-->
+        <i class="ri-menu-line menu"></i>
+
+        <div class="nav-links-container">
+            <!--Closing meny icon-->
+            <i class="ri-close-line close-menu"></i>
+
+            <!--List of item in nav bar-->
+            <ul class="nav-links">
+                <!-- Search icon -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-search-line"></i>
+                </a></li>
+
+                <!-- Donate dropdown -->
+                <li class="nav-links-items dropdown-menu-branch"><a href="#" data-toggle="dropdown-menu">Donate<i class="ri-arrow-down-s-line arrow_down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-map-pin-line icon"></i>Search by Location</a></li>
+                        <li class="dropdown-menu-item"><a href="search_by_charity.html"><i class="ri-hand-heart-line icon"></i>Search by Charity</a></li>
+                        <li class="dropdown-menu-item"><a href="request.html"><i class="ri-message-3-line icon"></i>Search by Request</a></li>
+                    </ul>
+                </li>
+
+                <!-- Request dropdown -->
+                <li class="nav-links-items dropdown-menu-branch"><a href="#" data-toggle="dropdown-menu">Request<i class="ri-arrow-down-s-line arrow_down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-hand-coin-line icon"></i>Request Monetary Donation</a></li>
+                        <li class="dropdown-menu-item"><a href="#"><i class="ri-restaurant-line icon"></i>Request Food Donation</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="nav-links">
+                <!-- About -->
+                <li class="nav-links-items"><a href="../about.html">About us</a></li>
+
+                <!-- Notification -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-notification-4-line icon"></i>
+                </a></li>
+
+                <!-- Avatar icon -->
+                <li class="nav-links-items"><a href="#">
+                    <i class="ri-account-circle-line icon"></i>
+                </a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- END OF NAVBAR -->
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="profile-card">
+            
+            <!-- Left Side Panel -->
+            <div class="left-panel">
+                <!-- Custom CSS Avatar -->
+                <div class="avatar-container">
+                    <div class="avatar-icon">
+                        <div class="avatar-icon-head"></div>
+                        <div class="avatar-icon-body"></div>
+                    </div>
+                </div>
+
+                <!-- Privacy Toggle -->
+                <div class="privacy-section">
+                    <p class="privacy-text">
+                        You can choose to be anonymous or public. <a href="#" class="learn-more">Learn more</a>
+                    </p>
+                    <label class="toggle-switch">
+                        <input type="checkbox">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Right Side Panel -->
+            <div class="right-panel">
+                <h1 class="greeting">Max,</h1>
+                <h2 class="helped-text">You've helped</h2>
+                <div class="people-count">51</div>
+                <h2 class="people-text">people!</h2>
+                <button class="details-btn">More details</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
