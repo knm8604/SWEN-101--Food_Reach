@@ -29,7 +29,7 @@ loginForm.addEventListener("submit", function(event) {
         };
         localStorage.setItem("loggedInUser", JSON.stringify(userData));
         alert("Login successful! Welcome, " + foundUser.name);
-        window.location.href = "home_page.html";
+        window.location.href = "index.html";
     }
     else {
         alert("Incorrect email or password. Please try again.");

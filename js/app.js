@@ -29,7 +29,7 @@ if (loggedInUser !== null) {
 }
 else {
     profileNav.classList.remove("logged-in");
-    profileLink.href = "login_page.html";
+    profileLink.href = "index.html";
     profileLink.removeAttribute("data-toggle");
     profileDropdown.style.display = "none";
 }
@@ -76,6 +76,6 @@ function collapseDropdownMenu() {
 signOutBtn.addEventListener("click", function(event) {
     event.preventDefault();
     localStorage.removeItem("loggedInUser");
-    window.location.href = "login_page.html";
+    window.location.href = "index.html";
 });
 
