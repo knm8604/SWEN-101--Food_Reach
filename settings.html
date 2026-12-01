@@ -8,7 +8,9 @@
     <link rel="icon" type="image/x-icon" href="../images/green_logo.png">
     <link rel="stylesheet" href="css/settings.css">
     <title>Food Reach</title>
-    <script src="app.js" defer></script>
+    <script src="js/app.js" defer></script>
+    <script src="js/users.js"></script>
+    <script src="js/login.js"></script>
 </head>
 <body>
     <!-- NAVBAR (COPY FOR ALL PAGES), LINK "navbar.css" FOR STYLES, CHANGE ANY RELATIVE PATHS AS NEEDED -->
@@ -57,10 +59,38 @@
                     <i class="ri-notification-4-line icon"></i>
                 </a></li>
 
-                <!-- Avatar icon -->
-                <li class="nav-links-items"><a href="#">
-                    <i class="ri-account-circle-line icon"></i>
-                </a></li>
+                <!-- Avatar dropdown -->
+                <li class="nav-links-items dropdown-menu-branch user-menu" id="profileNav">
+                    <a href="login_page.html" id="profileLink">
+                        <i class="ri-account-circle-line icon"></i>
+                    </a>
+
+                    <ul class="dropdown-menu avatar-dropdown" id="profileDropdown">
+                        <li class="dropdown-menu-item">
+                            <a href="account_management.html">
+                                <i class="ri-account-circle-fill icon"></i>Account
+                            </a>
+                        </li>
+
+                        <li class="dropdown-menu-item">
+                            <a href="settings.html">
+                                <i class="ri-settings-5-line icon"></i>Setting
+                            </a>
+                        </li>
+                        
+                        <li class="dropdown-menu-item">
+                            <a href="activity.html">
+                                <i class="ri-pulse-line icon"></i>Activity
+                            </a>
+                        </li>
+
+                        <li class="dropdown-menu-item">
+                            <a href="#" id="signOutBtn">
+                                <i class="ri-logout-box-r-line icon"></i>Sign out
+                            </a>
+                        </li>
+                    </ul>
+                </li>
             </ul>
         </div>
     </div>
