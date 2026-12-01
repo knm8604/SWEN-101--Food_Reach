@@ -20,7 +20,8 @@ body {
     padding: 0 3rem;
 }
 .nav-logo img{
-    width: 100%;
+    width: 120px;
+    height: 100%;
     object-fit: cover;
     margin-left: 15rem;
     cursor: pointer;
@@ -41,6 +42,7 @@ body {
     cursor: pointer;
     align-items: center;
     width: 100%;
+    height: 100%;
 }
 .nav-links-container {
     /* padding: 16px 0; */
