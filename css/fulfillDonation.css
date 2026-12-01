@@ -1,0 +1,165 @@
+.fulfill-donation-content {
+    margin: 30px;
+    width: calc(100vw - 30px);
+}
+
+h1.fulfill-header {
+    color: #3A5B22;
+    margin: 10px auto;
+}
+
+.donation-info-container {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 10px;
+    height: 60vh;
+}
+
+.requester-profile-card {
+    border-radius: 12px;
+    border: 3px solid #3A5B22;
+    height: 90%;
+    box-shadow: 4px 4px 5px 0px rgba(0, 0, 0, 0.25);
+    margin: auto 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.donation-info {
+    border-radius: 12px;
+    background-color: #91D06C;
+    height: 90%;
+    box-shadow: 4px 4px 5px 0px rgba(0, 0, 0, 0.25);
+    margin: auto 20px;
+    padding: 20px;
+}
+
+.requester-profile-card > .requester-info {
+    display: flex;
+    flex-direction: row;
+    margin: 5px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.requester-profile-card > .requester-info > h2 {
+    text-align: center;
+    color: #3A5B22;
+}
+
+.requester-profile-card > p {
+    margin: 10px;
+    color: #3A5B22;
+    width: 100%;
+}
+
+.requester-profile-card > button {
+    border-radius: 9999px;
+    border: 3px solid #3A5B22;
+    color: #3A5B22;
+    box-shadow: 4px 4px 5px 0px rgba(0, 0, 0, 0.25);
+    width: 50%;
+    background-color: transparent;
+    justify-self: flex-end;
+    align-self: center;
+    cursor: pointer;
+}
+
+.donation-info > p, .donation-info > h2, .donation-info h1 {
+    color: white;
+}
+
+.donation-info > h2 {
+    text-align: center;
+    margin: 10px;
+}
+
+.donation-info progress.donation-progress-bar {
+    appearance: none;
+    display: block;
+    width: 100%;
+    height: 50px;
+    border-radius: 12px;
+    border: none;
+    margin: 0 auto;
+}
+
+.progress-bar-wrapper {
+    position: relative;
+}
+
+.progress-labels {
+    display: flex;
+    inset: 0;
+    position: absolute;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 12px;
+}
+
+.progress-labels > :first-child {
+    color: white;
+}
+
+progress.donation-progress-bar::-webkit-progress-value {
+    border-radius: 0 12px 12px 0;
+}
+
+progress.donation-progress-bar::-moz-progress-bar {
+    border-radius: 0 12px 12px 0;
+}
+
+.donation-box-wrapper {
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.donation-box-wrapper > h2 {
+    text-align: center;
+}
+
+.donation-box-wrapper > input {
+    height: 40px;
+    text-align: center;
+    appearance: textfield;
+    border-radius: 12px;
+}
+
+.donation-buttons {
+    display: flex;
+    flex-direction: row;
+    width: 70%;
+    margin: 20px auto;
+    justify-content: space-around;
+}
+
+.donation-buttons * {
+    padding: 10px;
+    border-radius: 9999px;
+    width: 150px;
+    box-shadow: 4px 4px 5px 0px rgba(0, 0, 0, 0.25);
+    font-weight: bold;
+    font-size: large;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+#cancel-donation {
+    border: 3px solid #3A5B22;
+    background-color: transparent;
+    color: #3A5B22;
+}
+
+#contribute-donation {
+    color: white;
+    background-color: #3A5B22;
+    border: none;
+}
+
+.donation-buttons *:hover {
+    transform: scale(1.02);
+}
+
+.donation-buttons *:active {
+    transform: scale(0.99);
+}
