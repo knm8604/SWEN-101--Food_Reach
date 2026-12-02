@@ -183,6 +183,8 @@ body {
     background-color: var(--primary-green);
     color: var(--bg-white);
     border: none;
+    text-align: center;
+    text-decoration: none;
     border-radius: 8px;
     font-size: 15px;
     font-weight: 600;
