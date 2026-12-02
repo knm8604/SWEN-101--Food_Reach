@@ -220,17 +220,17 @@
         <div class="card-list">
             <!-- Card 1 -->
             <div class="card">
-                <button class="donate-btn">Donate</button>
+                <button class="donate-btn" onclick="linkToDonate()">Donate</button>
             </div>
 
             <!-- Card 2 -->
             <div class="card">
-                <button class="donate-btn">Donate</button>
+                <button class="donate-btn" onclick="linkToDonate()">Donate</button>
             </div>
 
             <!-- Card 3 -->
             <div class="card">
-                <button class="donate-btn">Donate</button>
+                <button class="donate-btn" onclick="linkToDonate()">Donate</button>
             </div>
             
             <!-- Card 4 (Partial view at bottom) -->
@@ -240,5 +240,10 @@
         </div>
     </div>
 
+    <script>
+        function linkToDonate() {
+            window.location.href = "/fulfill_donation.html";
+        }
+    </script>
 </body>
 </html>

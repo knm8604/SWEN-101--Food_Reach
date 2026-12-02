@@ -6,7 +6,7 @@
     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="css/navbar.css">
     <link rel="stylesheet" href="./css/fulfillDonation.css">
-    <title>Document</title>
+    <title>FoodReach - Fulfill Donation</title>
     <script src="js/app.js" defer></script>
     <script src="js/users.js"></script>
     <script src="js/login.js"></script>
@@ -124,9 +124,19 @@
             <input type="number" placeholder="$000.00" min="0.01" step="0.01">
         </div>
         <div class="donation-buttons">
-            <button id="cancel-donation">Cancel</button>
-            <button id="contribute-donation">Contribute</button>
+            <button id="cancel-donation" onclick="goBack()">Cancel</button>
+            <button id="contribute-donation" onclick="contribute()">Contribute</button>
         </div>
     </div>
+
+    <script>
+        function goBack() {
+            window.history.back();
+        }
+
+        function contribute() {
+            window.location.href = "/make_mon_donation.html";
+        }
+    </script>
 </body>
 </html>
